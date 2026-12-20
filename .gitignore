@@ -1,0 +1,10 @@
+build/
+*.elf
+*.nacp
+*.ovl
+*.nso
+*.npdm
+*.nsp
+*.exe
+/input-test
+/routing-test
